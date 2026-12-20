@@ -1,0 +1,1 @@
+S5 Compare. For one exclusive editor with all writes acknowledged and the current draft sent, read that record from the primary after settlement. Exact equality with the current edit means SAVED at this checkpoint. A difference means KEEP DRAFT. Show both values and never refresh away the local copy.

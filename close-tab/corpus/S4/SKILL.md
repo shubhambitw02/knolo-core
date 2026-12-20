@@ -1,0 +1,1 @@
+S4 Boundary. CHECK FIRST on unknown scope, incomplete logs, another possible writer or an unsuitable read. Require the same record, a primary snapshot started after all successes for this draft and no replay from cache. Retain the buffer and reconcile conflicts with the user.

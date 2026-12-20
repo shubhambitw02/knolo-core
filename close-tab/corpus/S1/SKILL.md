@@ -1,0 +1,1 @@
+S1 Overlap. Two successful full replacements can finish in either order. Even a green badge and the newest reply arriving last leave the current value unknown. CHECK FIRST. Keep the buffer open and read the authoritative record after every write settles.

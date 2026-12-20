@@ -1,0 +1,1 @@
+S2 Outstanding. A missing commit acknowledgement leaves a possible future overwrite. Even seeing your draft on the server now cannot exclude it. CHECK FIRST. Keep a copy, reconcile every request including retries and repeat the read. A timeout or client abort alone cannot clear the queue.

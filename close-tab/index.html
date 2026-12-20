@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Can I close this tab? · Autosave lab</title>
+  <link rel="stylesheet" href="demo/style.css">
+  <script defer src="src/race.js"></script>
+  <script defer src="src/policy.js"></script>
+  <script defer src="proof/cards.js"></script>
+  <script defer src="demo/replay.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="mark"><svg aria-hidden="true" width="30" height="26" viewBox="0 0 30 26">
+        <path d="M3 18V3h11l3 4h9v11z" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <path d="M1 11h13l3 4h12v10H1z" fill="currentColor"/>
+      </svg>Autosave lab</div>
+      <a href="#proof">Knolo V5 &nbsp; / &nbsp; Evidence ↓</a>
+    </header>
+    <section class="hero">
+      <h1>Can I close <em>this tab?</em></h1>
+      <p>You moved a meeting from <strong>3 PM</strong> to <strong>4 PM</strong>. <span id="status">Both saves succeeded.</span><br>
+      These are two possible histories of the same tab. What will survive a refresh?</p>
+    </section>
+    <section aria-label="Compare two histories">
+      <div class="bar">
+        <div id="steps" aria-label="Progress"><b>01 &nbsp; Replies</b><b>02 &nbsp; Read</b><b>03 &nbsp; Repair</b></div>
+        <button type="button" id="reset">↺ &nbsp; Reset</button>
+      </div>
+      <div id="panels"></div>
+      <noscript>This replay needs local JavaScript. The README includes the terminal alternative.</noscript>
+      <div class="action">
+        <div aria-live="polite" aria-atomic="true">
+          <strong id="finding"></strong>
+          <span id="detail"></span>
+        </div>
+        <button type="button" id="next">Read both records →</button>
+      </div>
+      <div class="controls">
+        <button type="button" id="reveal" aria-pressed="false">Reveal server order</button>
+        <button type="button" id="early" aria-pressed="false">Try an early read</button>
+      </div>
+    </section>
+    <details id="proof">
+      <summary>Which rule did the agent use?</summary>
+      <div id="rules"></div>
+      <p>These excerpts come from the archived searches. Run <code>npm test</code> to check the image,
+        replay the receipts and test the decisions. Knolo checks retrieval integrity. The simulation checks the verdict.</p>
+      <a href="proof/outputs.json">CLI verify and cite output ↗</a>
+    </details>
+    <details>
+      <summary>Prevent the race by queuing the second save</summary>
+      <p>Keep B editable while A is in flight. Send B only after the server confirms A committed.
+        A lost reply should pause the queue for reconciliation.</p>
+      <label><input type="checkbox" id="drop"> Drop A’s acknowledgement</label>
+      <div id="queue" aria-live="polite"></div>
+    </details>
+    <details>
+      <summary>Explore all six event orders</summary>
+      <p>Both writes are already in flight. A and B mark commits. Each must precede its own OK.
+      Three orders finish at 3 PM. Counting possible orders tells us nothing about their frequency.</p>
+      <div id="orders"></div>
+    </details>
+    <footer>One writer · Full replacements · Authoritative reads · Synthetic data only</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,1 @@
+S3 Unsent. A newer local edit has no matching send for this record and generation. KEEP DRAFT even if the last submitted text survived. Preserve the current buffer before navigating. Queue the latest edit behind outstanding writes, then check it again.

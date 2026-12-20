@@ -1,0 +1,1 @@
+S6 Repair. Only with permission, a settled queue and a known earlier value from this editor, serialize one resave of the retained draft against the observed revision. Stop on conflict or unknown provenance. Confirm with a new primary read and compare again. Never silently replace unrelated work.

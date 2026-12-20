@@ -1,0 +1,37 @@
+[
+  {
+    "record": "note/92",
+    "verdict": "CHECK FIRST",
+    "rule": "S1"
+  },
+  {
+    "record": "book/43",
+    "verdict": "KEEP DRAFT",
+    "rule": "S5"
+  },
+  {
+    "record": "card/01",
+    "verdict": "CHECK FIRST",
+    "rule": "S4"
+  },
+  {
+    "record": "list/33",
+    "verdict": "CHECK FIRST",
+    "rule": "S2"
+  },
+  {
+    "record": "slot/15",
+    "verdict": "KEEP DRAFT",
+    "rule": "S3"
+  },
+  {
+    "record": "plan/99",
+    "verdict": "SAVED",
+    "rule": "S5"
+  },
+  {
+    "record": "room/04",
+    "verdict": "CHECK FIRST",
+    "rule": "S4"
+  }
+]
